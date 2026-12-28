@@ -1,0 +1,19 @@
+# Local secrets & database configuration
+config.php
+.env
+.env.*
+
+# Real data dumps, backups & archives
+*migration*.sql
+*backup*.sql
+*dump*.sql
+*.zip
+*.tar.gz
+*.log
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
